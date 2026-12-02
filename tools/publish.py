@@ -470,6 +470,13 @@ def tiktok_publish(post, day_dir, dry):
 
 PUBLISHERS = {"ig": ig_publish, "fb": fb_publish, "yt": yt_publish, "tiktok": tiktok_publish}
 
+REQUIRED_ENV = {
+    "ig": ("META_IG_USER_ID", "META_PAGE_TOKEN", "MEDIA_PUBLIC_BASE"),
+    "fb": ("META_PAGE_ID", "META_PAGE_TOKEN"),
+    "yt": ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"),
+    "tiktok": ("TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN"),
+}
+
 
 # ---------------------------------------------------------------- run
 
@@ -578,6 +585,17 @@ def main():
 
     if args.dry_run:
         return dry_run(tasks, folder, date_str)
+
+    missing = sorted({
+        name
+        for task in tasks
+        for name in REQUIRED_ENV[task["platform"]]
+        if not os.environ.get(name, "").strip()
+    })
+    if missing:
+        print("Siri/variables hazijawekwa: " + ", ".join(missing))
+        print("Weka kwa tools/setup_secrets.py kisha uendeshe tena.")
+        return 1
 
     state = load_state()
     failures = 0
