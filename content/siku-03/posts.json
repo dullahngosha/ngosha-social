@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-03",
+  "schedule": "3x/day 07:30, 13:00, 20:00 EAT",
+  "posts": [
+    {
+      "id": "am-carousel",
+      "type": "carousel",
+      "files": [
+        "carousel-4/01.png",
+        "carousel-4/02.png",
+        "carousel-4/03.png",
+        "carousel-4/04.png",
+        "carousel-4/05.png",
+        "carousel-4/06.png",
+        "carousel-4/07.png"
+      ],
+      "caption": "Connector yako ya kwanza: Gmail + Claude 📬🔌 (Sehemu ya 2 ya MCP)\n\n1️⃣ Fungua Claude, nenda Settings kisha Connectors.\n2️⃣ Chagua Gmail, bonyeza Connect, ingia kwa Google na uruhusu.\n3️⃣ Jaribu kwa Kiswahili: \"Nipe muhtasari wa email za wiki hii kutoka kwa mteja wangu.\"\n4️⃣ Iombe rasimu ya jibu, kisha wewe ndiye unaamua kutuma.\n🔒 Kagua kila rasimu kabla ya kutuma. Unaweza kuondoa connector muda wowote. Baadhi ya connectors zinahitaji mpango fulani wa Claude.\n\nJe, utajaribu leo? Niambie kwenye comment 👇\n\n#Claude #MCP #AIkwaKiswahili #Gmail #JifunzeAI #AITanzania",
+      "times": {
+        "instagram": "07:30",
+        "facebook": "07:35"
+      }
+    },
+    {
+      "id": "am-slides",
+      "type": "video",
+      "file": "slides-carousel-4.mp4",
+      "title": "Unganisha Gmail na Claude kwa hatua 4 #shorts",
+      "caption": "Connector yako ya kwanza: Gmail + Claude 📬🔌 (Sehemu ya 2 ya MCP)\n\n1️⃣ Fungua Claude, nenda Settings kisha Connectors.\n2️⃣ Chagua Gmail, bonyeza Connect, ingia kwa Google na uruhusu.\n3️⃣ Jaribu kwa Kiswahili: \"Nipe muhtasari wa email za wiki hii kutoka kwa mteja wangu.\"\n4️⃣ Iombe rasimu ya jibu, kisha wewe ndiye unaamua kutuma.\n🔒 Kagua kila rasimu kabla ya kutuma. Unaweza kuondoa connector muda wowote. Baadhi ya connectors zinahitaji mpango fulani wa Claude.\n\nJe, utajaribu leo? Niambie kwenye comment 👇\n\n#Claude #MCP #AIkwaKiswahili #Gmail #JifunzeAI #AITanzania",
+      "times": {
+        "tiktok": "07:40",
+        "youtube": "07:45"
+      }
+    },
+    {
+      "id": "midday-carousel",
+      "type": "carousel",
+      "files": [
+        "carousel-5/01.png",
+        "carousel-5/02.png",
+        "carousel-5/03.png",
+        "carousel-5/04.png",
+        "carousel-5/05.png",
+        "carousel-5/06.png",
+        "carousel-5/07.png"
+      ],
+      "caption": "AI yako inakosa vitu 5. 👀\nTools 5 za bure, open source, zenye jumla ya nyota 144,000+ GitHub. Telezesha, kutoka ndogo hadi Legendary:\n\n1. Poki: AI inayotumia iPhone yako (github.com/JosssphZhou/poki)\n2. Agent of Empires: endesha coding agents kadhaa kwenye dashboard moja (github.com/agent-of-empires/agent-of-empires)\n3. avoid-ai-writing: ondoa ladha ya AI kwenye maandishi yako (github.com/conorbronsdon/avoid-ai-writing)\n4. Obscura: browser iliyojengwa kwa AI agents (github.com/h4ckf0r0day/obscura)\n5. OmniRoute: endpoint moja kwa providers 375 za AI (github.com/cheaper-inference/OmniRoute)\n\nAnza na moja, si zote. Mgeni kwenye AI? Anza na avoid-ai-writing.\n\nHifadhi post hii, na niambie kwenye comment: ipi utaanza nayo?\nFollow @ngoshachatbot kwa AI kwa Kiswahili kila siku.\n\nEN: 5 free open-source power-ups for your AI. Start with one, not five.\n\n(tools za bure za AI, GitHub, open source, AI agents, Claude Code, AI Tanzania)\n\n#AIkwaKiswahili #AITanzania #OpenSource #GitHub #JifunzeAI",
+      "times": {
+        "instagram": "13:00",
+        "facebook": "13:05"
+      }
+    },
+    {
+      "id": "midday-slides",
+      "type": "video",
+      "file": "slides-carousel-5.mp4",
+      "title": "Tools 5 za bure za GitHub kwa AI yako #shorts",
+      "caption": "AI yako inakosa vitu 5. 👀\nTools 5 za bure, open source, zenye jumla ya nyota 144,000+ GitHub. Telezesha, kutoka ndogo hadi Legendary:\n\n1. Poki: AI inayotumia iPhone yako (github.com/JosssphZhou/poki)\n2. Agent of Empires: endesha coding agents kadhaa kwenye dashboard moja (github.com/agent-of-empires/agent-of-empires)\n3. avoid-ai-writing: ondoa ladha ya AI kwenye maandishi yako (github.com/conorbronsdon/avoid-ai-writing)\n4. Obscura: browser iliyojengwa kwa AI agents (github.com/h4ckf0r0day/obscura)\n5. OmniRoute: endpoint moja kwa providers 375 za AI (github.com/cheaper-inference/OmniRoute)\n\nAnza na moja, si zote. Mgeni kwenye AI? Anza na avoid-ai-writing.\n\nHifadhi post hii, na niambie kwenye comment: ipi utaanza nayo?\nFollow @ngoshachatbot kwa AI kwa Kiswahili kila siku.\n\nEN: 5 free open-source power-ups for your AI. Start with one, not five.\n\n(tools za bure za AI, GitHub, open source, AI agents, Claude Code, AI Tanzania)\n\n#AIkwaKiswahili #AITanzania #OpenSource #GitHub #JifunzeAI",
+      "times": {
+        "tiktok": "13:10",
+        "youtube": "13:15"
+      }
+    },
+    {
+      "id": "pm-video",
+      "type": "video",
+      "file": "video-5-canva-poster.mp4",
+      "title": "Poster ya biashara kwa sekunde 30 na Canva AI #shorts",
+      "caption": "Poster ya biashara kwa sekunde 30, bila kujua design 🎨⚡\n\n1️⃣ Fungua canva.com, ingia, kisha bonyeza Canva AI (Magic Design).\n2️⃣ Andika maelezo: \"Poster ya ofa ya duka la simu Dar, rangi za bluu, punguzo 20%.\"\n3️⃣ Chagua design unayopenda, badilisha maandishi na namba, kisha Download.\n⚠️ Hakiki maandishi: AI hukosea tahajia ya Kiswahili mara nyingi. Baadhi ya vipengele vina kikomo kwenye mpango wa bure.\n\nHifadhi video hii 📌 na follow @ngoshachatbot kwa AI ya kazi kila siku.\nEN: Make a business poster in 30 seconds with Canva AI.\n\n#Canva #CanvaAI #AIkwaKiswahili #BiasharaTanzania #JifunzeAI #AITanzania",
+      "times": {
+        "instagram": "20:00",
+        "facebook": "20:05",
+        "tiktok": "20:10",
+        "youtube": "20:15"
+      }
+    }
+  ]
+}

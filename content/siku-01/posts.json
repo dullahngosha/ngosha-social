@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-01",
+  "posts": [
+    {
+      "id": "am-carousel",
+      "type": "carousel",
+      "files": [
+        "carousel-1/01.png",
+        "carousel-1/02.png",
+        "carousel-1/03.png",
+        "carousel-1/04.png",
+        "carousel-1/05.png",
+        "carousel-1/06.png",
+        "carousel-1/07.png"
+      ],
+      "caption": "Zana 5 za AI za BURE unazoweza kutumia leo 🔥 Telezesha →\nIpi umeshawahi kutumia? Niambie kwenye comment 👇 Hifadhi kwa baadaye 📌\n#AIkwaKiswahili #AITanzania #TeknolojiaTanzania #JifunzeAI #Bongo #AI",
+      "times": {
+        "instagram": "17:30",
+        "facebook": "17:40"
+      }
+    },
+    {
+      "id": "am-video-fb",
+      "type": "video",
+      "file": "video-1-prompt-3.mp4",
+      "caption": "Nakili prompt hizi 3, utaokoa saa nzima leo ⏱️\n1) Panga siku: \"Nipangie siku yangu: nina kazi hizi [orodha]. Nipe ratiba kwa saa, nianze na muhimu zaidi.\"\n2) Jibu email: \"Jibu email hii kwa adabu na kwa ufupi, kwa Kiswahili rasmi: [bandika email].\"\n3) Elewa haraka: \"Nieleze [mada] kama nina miaka 12, kisha nipe mfano mmoja wa Tanzania.\"\n\nHifadhi video hii 📌 na follow @ngoshachatbot kwa prompt mpya kila siku.\nEN: Copy these 3 AI prompts and save an hour today.\n#AIkwaKiswahili #AITanzania #ChatGPTKiswahili #JifunzeAI #TechTanzania #AI",
+      "times": {
+        "facebook": "17:35"
+      }
+    },
+    {
+      "id": "pm-carousel",
+      "type": "carousel",
+      "files": [
+        "carousel-2/01.png",
+        "carousel-2/02.png",
+        "carousel-2/03.png",
+        "carousel-2/04.png",
+        "carousel-2/05.png",
+        "carousel-2/06.png",
+        "carousel-2/07.png"
+      ],
+      "caption": "MCP ni nini? Kwa nini kila mtu wa AI anaizungumzia mwaka huu 🤖 Telezesha →\nHifadhi 📌 Tuma kwa rafiki anayependa tech.\n#AIkwaKiswahili #MCP #Claude #AITanzania #JifunzeAI #TechTanzania",
+      "times": {
+        "instagram": "19:30",
+        "facebook": "19:35"
+      }
+    },
+    {
+      "id": "pm-video",
+      "type": "video",
+      "file": "video-2-cv-ai.mp4",
+      "title": "CV yako inakataliwa kwa sababu hii moja: iboreshe kwa AI #shorts",
+      "caption": "CV yako inakataliwa kwa sababu hii moja 👀 Tumia AI kuiboresha kwa dakika 5 (bila kubuni uzoefu).\n⚠️ Usiweke namba ya NIDA wala taarifa nyeti kwenye AI.\nFollow kwa AI ya kazi kila siku.\nEN: Use AI to tailor your CV in 5 minutes.\n#AIkwaKiswahili #AjiraTanzania #CV #ChatGPTKiswahili #JifunzeAI #AI",
+      "times": {
+        "instagram": "20:00",
+        "facebook": "20:05",
+        "tiktok": "20:30",
+        "youtube": "21:00"
+      }
+    }
+  ]
+}

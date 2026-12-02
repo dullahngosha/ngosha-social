@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "schedule": "3x/day 07:30, 13:00, 20:00 EAT",
+  "posts": [
+    {
+      "id": "am-video",
+      "type": "video",
+      "file": "video-3-notebooklm-pdf.mp4",
+      "title": "PDF ya kurasa 50? Ielewe kwa dakika 5 na NotebookLM #shorts",
+      "caption": "PDF ya kurasa 50? Ielewe kwa dakika 5 📄⚡\n\n1️⃣ Fungua notebooklm.google.com na uingie kwa akaunti ya Google.\n2️⃣ Bonyeza \"Add source\" kisha weka PDF yako.\n3️⃣ Andika: \"Nipe mambo 5 muhimu ya hati hii kwa Kiswahili, na ukurasa yalipo.\"\n⚠️ Hakiki kila jibu kwenye ukurasa uliotajwa.\n\nHifadhi video hii 📌 na follow @ngoshachatbot kwa AI ya kazi kila siku.\nEN: Understand a 50-page PDF in 5 minutes with NotebookLM.\n\n#NotebookLM #AIkwaKiswahili #JifunzeAI #AITanzania #Wanafunzi #TechTanzania",
+      "times": {
+        "instagram": "07:30",
+        "facebook": "07:35",
+        "tiktok": "07:40",
+        "youtube": "07:45"
+      }
+    },
+    {
+      "id": "midday-carousel",
+      "type": "carousel",
+      "files": [
+        "carousel-3/01.png",
+        "carousel-3/02.png",
+        "carousel-3/03.png",
+        "carousel-3/04.png",
+        "carousel-3/05.png",
+        "carousel-3/06.png",
+        "carousel-3/07.png"
+      ],
+      "caption": "Prompt mbaya vs prompt nzuri ✍️🤖\n\nAI inakupa jibu dhaifu kwa sababu imepewa swali dhaifu. Tumia kanuni hii ya sehemu 4:\n1️⃣ Jukumu: \"Wewe ni mtaalamu wa matangazo…\"\n2️⃣ Muktadha: biashara yako, mahali, wateja, bei.\n3️⃣ Kazi wazi: \"Niandikie tangazo fupi la WhatsApp la ofa ya wiki hii.\"\n4️⃣ Muundo: maneno 50, Kiswahili rahisi, emoji 2, namba ya simu mwishoni.\n\n❌ \"Niandikie tangazo.\"\n✅ Jukumu + Muktadha + Kazi + Muundo katika prompt moja.\n\nHifadhi post hii 📌 na follow @ngoshachatbot kwa somo jipya la AI kila siku.\n\n#AIkwaKiswahili #ChatGPTKiswahili #JifunzeAI #PromptEngineering #AITanzania #TechTanzania",
+      "times": {
+        "instagram": "13:00",
+        "facebook": "13:05"
+      }
+    },
+    {
+      "id": "midday-slides",
+      "type": "video",
+      "file": "slides-carousel-3.mp4",
+      "title": "Prompt mbaya vs prompt nzuri: kanuni ya sehemu 4 #shorts",
+      "caption": "Prompt mbaya vs prompt nzuri ✍️🤖\n\nAI inakupa jibu dhaifu kwa sababu imepewa swali dhaifu. Tumia kanuni hii ya sehemu 4:\n1️⃣ Jukumu: \"Wewe ni mtaalamu wa matangazo…\"\n2️⃣ Muktadha: biashara yako, mahali, wateja, bei.\n3️⃣ Kazi wazi: \"Niandikie tangazo fupi la WhatsApp la ofa ya wiki hii.\"\n4️⃣ Muundo: maneno 50, Kiswahili rahisi, emoji 2, namba ya simu mwishoni.\n\n❌ \"Niandikie tangazo.\"\n✅ Jukumu + Muktadha + Kazi + Muundo katika prompt moja.\n\nHifadhi post hii 📌 na follow @ngoshachatbot kwa somo jipya la AI kila siku.\n\n#AIkwaKiswahili #ChatGPTKiswahili #JifunzeAI #PromptEngineering #AITanzania #TechTanzania",
+      "times": {
+        "tiktok": "13:10",
+        "youtube": "13:15"
+      }
+    },
+    {
+      "id": "pm-video",
+      "type": "video",
+      "file": "video-4-ai-na-kazi.mp4",
+      "title": "AI haitachukua kazi yako, mtu anayeitumia atachukua #shorts",
+      "caption": "AI haitachukua kazi yako… mtu anayeitumia AI ndiye atakayeichukua 💼🤖\n\nAnza leo hivi:\n1️⃣ Chagua kazi moja unayorudia kila siku (ripoti, email, ratiba).\n2️⃣ Iache AI iandike rasimu ya kwanza, wewe kagua na umalizie.\n3️⃣ Tumia muda uliookoa kujifunza ujuzi mpya kila wiki.\n⚠️ Usiweke siri za kazi kwenye AI bila ruhusa ya mwajiri.\n\nWewe unatumia AI kwa kazi gani? Niambie kwenye comment 👇\nFollow @ngoshachatbot kwa AI ya kazi kila siku.\n\n#AIkwaKiswahili #AjiraTanzania #JifunzeAI #AITanzania #Kazi #TechTanzania",
+      "times": {
+        "instagram": "20:00",
+        "facebook": "20:05",
+        "tiktok": "20:10",
+        "youtube": "20:15"
+      }
+    }
+  ]
+}

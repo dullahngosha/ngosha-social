@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.tiktok_refresh
+yt_refresh_token.txt
+tiktok_tokens.json
+.venv/
+.DS_Store
+Thumbs.db
