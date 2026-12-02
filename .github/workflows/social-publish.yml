@@ -82,7 +82,7 @@ jobs:
           META_IG_USER_ID: ${{ vars.META_IG_USER_ID }}
           META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
           TIKTOK_USERNAME: ${{ vars.TIKTOK_USERNAME }}
-          MEDIA_PUBLIC_BASE: ${{ vars.MEDIA_PUBLIC_BASE || format('https://raw.githubusercontent.com/{0}/{1}', github.repository, github.ref_name) }}
+          MEDIA_PUBLIC_BASE: ${{ vars.MEDIA_PUBLIC_BASE || format('https://cdn.jsdelivr.net/gh/{0}@{1}', github.repository, github.ref_name) }}
         run: |
           args=(--slot "$SLOT" --platforms "${{ github.event.inputs.platforms || 'all' }}")
           if [ -n "${{ github.event.inputs.date }}" ]; then args+=(--date "${{ github.event.inputs.date }}"); fi

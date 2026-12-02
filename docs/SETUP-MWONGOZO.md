@@ -10,9 +10,9 @@ kila siku saa 07:30, 13:00 na 20:00 EAT bila PC kuwaka.
 Repo: `dullahngosha/ngosha-social` (public).
 
 Kwa nini public: Instagram inahitaji URL ya umma ya media; repo public inatoa
-`raw.githubusercontent.com` yenye content-type sahihi na dakika za Actions bila
-kikomo. Maudhui yanachapishwa hadharani kwenye mitandao hivyo hata hivyo; siri
-haziko kwenye repo.
+**jsDelivr** (`cdn.jsdelivr.net/gh/dullahngosha/ngosha-social@main/...`) yenye
+content-type sahihi (`video/mp4`) na dakika za Actions bila kikomo. Maudhui
+yanachapishwa hadharani kwenye mitandao hivyo hata hivyo; siri haziko kwenye repo.
 
 ---
 
@@ -115,7 +115,7 @@ gh secret set SECRETS_PAT --repo dullahngosha/ngosha-social
 Variable:
 ```
 gh variable set MEDIA_PUBLIC_BASE \
-  --body "https://raw.githubusercontent.com/dullahngosha/ngosha-social/main" \
+  --body "https://cdn.jsdelivr.net/gh/dullahngosha/ngosha-social@main" \
   --repo dullahngosha/ngosha-social
 ```
 

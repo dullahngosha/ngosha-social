@@ -72,9 +72,10 @@ reports/YYYY-MM-DD.md          # ripoti ya siku
 ### Kwa nini repo iwe public?
 
 Instagram inahitaji **URL ya umma** ya media (`image_url` / `video_url`).
-Repo ya public inatoa `raw.githubusercontent.com` yenye content-type sahihi na
-Actions dakika zisizo na kikomo. Maudhui yanachapishwa hadharani kwenye mitandao
-hivyo hata hivyo. Siri haziko kwenye repo — ziko GitHub Secrets.
+Repo ya public inatoa **jsDelivr** (`cdn.jsdelivr.net/gh/<owner>/<repo>@main/...`)
+yenye content-type sahihi (`video/mp4`, `image/jpeg`) na Actions dakika zisizo
+na kikomo. Maudhui yanachapishwa hadharani kwenye mitandao hivyo hata hivyo.
+Siri haziko kwenye repo — ziko GitHub Secrets.
 
 Kama repo ni private, weka `MEDIA_PUBLIC_BASE` kwenye host ya umma (mf. Cloudflare
 R2 free tier au GitHub Pages ya repo nyingine ya public).
@@ -100,7 +101,7 @@ gh variable set META_PAGE_ID --body "..."
 gh variable set META_IG_USER_ID --body "..."
 gh variable set META_GRAPH_VERSION --body "v21.0"
 gh variable set TIKTOK_USERNAME --body "ngoshachatbot"
-gh variable set MEDIA_PUBLIC_BASE --body "https://raw.githubusercontent.com/dullahngosha/ngosha-social/main"
+gh variable set MEDIA_PUBLIC_BASE --body "https://cdn.jsdelivr.net/gh/dullahngosha/ngosha-social@main"
 ```
 
 ### YouTube refresh token
