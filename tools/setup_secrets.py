@@ -56,7 +56,7 @@ def main():
         ("META_IG_USER_ID", "ID ya Instagram Business"),
         ("META_GRAPH_VERSION", "chaguo-msingi v21.0"),
         ("TIKTOK_USERNAME", "chaguo-msingi ngoshachatbot"),
-        ("MEDIA_PUBLIC_BASE", f"https://raw.githubusercontent.com/{repo}/main"),
+        ("MEDIA_PUBLIC_BASE", f"tayari imewekwa (jsDelivr) — Enter=ruka"),
     ]
 
     print(f"Repo: {repo}\n")

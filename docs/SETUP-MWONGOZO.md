@@ -27,19 +27,27 @@ yanachapishwa hadharani kwenye mitandao hivyo hata hivyo; siri haziko kwenye rep
    - Ruhusa: `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`,
      `instagram_basic`, `instagram_content_publish`, `business_management`.
    - Generate Access Token → ingia ukubali.
-5. Pata Page ID na IG user ID:
+5. **Njia rahisi (inayopendekezwa)** — weka page token, Page ID na IG ID kwa
+   script moja (inauliza App ID, App Secret na token fupi kwa getpass):
+   ```
+   py -3.13 tools/meta_setup.py --repo dullahngosha/ngosha-social
+   ```
+   Script inabadilisha token kuwa ya siku ~60, inachagua Page, inathibitisha
+   IG Business, na kuweka `META_PAGE_TOKEN`, `META_PAGE_ID`,
+   `META_IG_USER_ID`, `META_GRAPH_VERSION`. Ongeza `--dry-run` kuona tu.
+
+6. **Njia ya mkono (hiari)** — kama unataka kubonyeza mwenyewe:
    ```
    GET /me/accounts?fields=id,name,instagram_business_account
    ```
    `id` = **META_PAGE_ID**; `instagram_business_account.id` = **META_IG_USER_ID**.
-6. Badilisha user token kuwa **Page token ya muda mrefu**:
+   Kisha badilisha token:
    ```
    GET /oauth/access_token?grant_type=fb_exchange_token
        &client_id={APP_ID}&client_secret={APP_SECRET}
        &fb_exchange_token={TOKEN_FUPI}
    ```
-   Kisha `GET /{PAGE_ID}?fields=access_token` kwa token ya Page.
-7. Weka:
+   na `GET /{PAGE_ID}?fields=access_token` kwa token ya Page, kisha:
    ```
    gh secret set META_PAGE_TOKEN --repo dullahngosha/ngosha-social
    gh variable set META_PAGE_ID --body "<page_id>" --repo dullahngosha/ngosha-social
